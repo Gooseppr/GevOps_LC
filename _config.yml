@@ -25,3 +25,8 @@ defaults:
       type: "pages"
     values:
       render_with_liquid: false
+
+# Les données de révision ne font pas partie du site public.
+exclude:
+  - pipeline/review_config.json
+  - pipeline/review_state.json
